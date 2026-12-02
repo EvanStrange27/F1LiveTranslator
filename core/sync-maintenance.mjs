@@ -1,5 +1,5 @@
 import {readdir,readFile,stat,realpath,mkdir,copyFile,unlink} from 'node:fs/promises';
-import {join,resolve,relative,dirname} from 'node:path';
+import {join,resolve,relative,dirname,basename} from 'node:path';
 import {randomUUID,createHash} from 'node:crypto';
 import {atomicJSON,digest} from './files.mjs';
 import {firstChunk,pathWithin} from './sync-files.mjs';
@@ -11,11 +11,23 @@ const formats={records:['videolivetrans-archive','events',10000],subtitles:['f1l
 const hash=text=>createHash('sha256').update(text).digest('hex');
 const invalidEmptyCache=r=>r.kind==='translation'&&r.result?.segments?.some(s=>s.runs?.some(p=>p?.text===''));
 
+// A new backup directory may sit below an existing Windows short-path alias.
+async function resolveBackupPath(path) {
+  try {
+    return await realpath(path);
+  } catch (error) {
+    const parent = dirname(path);
+    if (error.code !== 'ENOENT' || parent === path) throw error;
+    return join(await resolveBackupPath(parent), basename(path));
+  }
+}
+
 // Compaction keeps the v1 protocols and event identities, including deletion
 // tombstones and progress parents. No shared mutable database enters iCloud.
 export async function compactSyncFolder({folder,backupFolder,deviceId,minFiles=64,minAgeMs=120000,maxSourceBytes=64*1024}){
  if(!folder||!/^[A-Za-z0-9:_-]{1,150}$/.test(deviceId))throw new Error('同步整理路径或设备无效');
- const root=await realpath(folder),backup=resolve(backupFolder);if(backup===root||pathWithin(root,backup))throw new Error('整理备份必须位于同步目录以外');
+ const root=await realpath(folder),backup=await resolveBackupPath(resolve(backupFolder));
+ if(!relative(root,backup)||pathWithin(root,backup))throw new Error('整理备份必须位于同步目录以外');
  const report={version:1,startedAt:new Date().toISOString(),root,backup,oldFiles:0,newFiles:0,removedFiles:0,invalidCacheEntries:0,namespaces:[],errors:[]};
  await mkdir(backup,{recursive:true});const scratch=new Archive(':memory:'),cache=new SubtitleCache(scratch),annotations=new Annotations(scratch);
  try{
@@ -24,7 +36,7 @@ export async function compactSyncFolder({folder,backupFolder,deviceId,minFiles=6
    const files=[];
    for(const name of names.sort()){
     if(!/^[a-f0-9-]{36}\.json$/.test(name))continue;const path=join(directory,name),info=await stat(path);
-    if(info.size>maxSourceBytes||Date.now()-info.mtimeMs<minAgeMs)continue;
+    if(info.size>maxSourceBytes||(minAgeMs>0&&Date.now()-info.mtimeMs<minAgeMs))continue;
     const resolved=await realpath(path);if(!pathWithin(root,resolved))throw new Error('同步整理文件越过目录边界');
     const raw=await readFile(path,'utf8'),{sha256,...body}=JSON.parse(raw);
     if(body.format!==format||body.version!==1||digest(body)!==sha256||!Array.isArray(body[field]))throw new Error('同步整理遇到损坏或未知格式，原文件保留');
