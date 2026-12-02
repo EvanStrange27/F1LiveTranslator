@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "F1LiveTranslator · F1 TV 双语字幕",
+  "version": "0.4.0",
+  "minimum_chrome_version": "116",
+  "description": "连接本机 F1LiveTranslator，预读并翻译 F1 TV 英文字幕，保存比赛记录。",
+  "permissions": ["scripting", "storage", "alarms"],
+  "host_permissions": ["https://f1tv.formula1.com/*", "http://127.0.0.1:8765/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "连接 F1LiveTranslator"},
+  "content_scripts": [
+    {"matches":["https://f1tv.formula1.com/*"],"js":["content-bridge.js"],"run_at":"document_start"},
+    {"matches":["https://f1tv.formula1.com/*"],"js":["subtitle-source.js","prefetch-reader.js","page-adapter.js"],"run_at":"document_idle","world":"MAIN"}
+  ]
+}

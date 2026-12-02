@@ -1,0 +1,88 @@
+{
+  "name": "f1live-translator",
+  "version": "0.6.1",
+  "description": "English and Simplified Chinese captions for F1 TV, with a local race archive and an iOS reader.",
+  "author": "F1LiveTranslator",
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/EvanStrange27/F1LiveTranslator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EvanStrange27/F1LiveTranslator.git"
+  },
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.mjs",
+  "scripts": {
+    "start": "electron .",
+    "prototype": "node server/translation-bridge.mjs",
+    "build": "tsc --noEmit && vite build",
+    "dev": "npm run build && electron .",
+    "test": "node --test tests/*.test.mjs",
+    "pack": "npm run build && electron-builder --win nsis --x64 --publish never"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "build": {
+    "appId": "org.f1livetranslator.desktop",
+    "productName": "F1LiveTranslator",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "desktop/**",
+      "core/**",
+      "server/openai-translation.mjs",
+      "ui-build/**",
+      "package.json",
+      "server/custom-translation.mjs",
+      "server/translate.mjs"
+    ],
+    "extraResources": [
+      {
+        "from": "extension",
+        "to": "extension",
+        "filter": [
+          "manifest.json",
+          "background.js",
+          "content-bridge.js",
+          "page-adapter.js",
+          "prefetch-reader.js",
+          "subtitle-source.js"
+        ]
+      },
+      {
+        "from": "licenses",
+        "to": "licenses"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "artifactName": "F1LiveTranslator-Setup-${version}.${ext}",
+      "signExecutable": false
+    },
+    "nsis": {
+      "guid": "5506013e-876d-5676-a2f3-d9f228e0e443",
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  },
+  "dependencies": {
+    "koffi": "3.3.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ws": "8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "electron": "45.3.2",
+    "electron-builder": "26.18.0",
+    "playwright": "1.65.1",
+    "typescript": "7.0.2",
+    "vite": "8.3.8"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "warning": "TEST VECTOR ONLY. Never use these keys or nonces for real credentials.",
+  "passphrase": "VideoLiveTrans-test-口令-é",
+  "expectedMasterKey": "QkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkI=",
+  "expectedCredential": {
+    "provider": "openai",
+    "key": "sk-test-vector-not-a-real-api-key",
+    "updatedAt": "2026-11-15T00:00:00.000Z",
+    "deviceId": "test-device"
+  },
+  "wrap": {
+    "protected": "eyJmb3JtYXQiOiJ2aWRlb2xpdmV0cmFucy12YXVsdCIsInZlcnNpb24iOjEsImFlYWQiOiJBRVMtMjU2LUdDTSIsImtpbmQiOiJrZXktd3JhcCIsInZhdWx0SWQiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJtYXN0ZXJLZXlJZCI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiIsImtkZiI6eyJuYW1lIjoiUEJLREYyIiwiaGFzaCI6IlNIQS0yNTYiLCJpdGVyYXRpb25zIjo2MDAwMDAsImRlcml2ZWRLZXlCeXRlcyI6MzIsImVuY29kaW5nIjoiVVRGLTgiLCJub3JtYWxpemF0aW9uIjoiTkZDIiwic2FsdCI6IkpDUWtKQ1FrSkNRa0pDUWtKQ1FrSkNRa0pDUWtKQ1FrSkNRa0pDUWtKQ1E9In19",
+    "nonce": "3DdJMhPeMIMfmCvN",
+    "ciphertext": "B/Dq+pPJMVDGp9oVlorAB0q4hJJghXb+mDx+nD4czys=",
+    "tag": "qJQPchEce57ut+IAwDwHHw=="
+  },
+  "credential": {
+    "protected": "eyJmb3JtYXQiOiJ2aWRlb2xpdmV0cmFucy12YXVsdCIsInZlcnNpb24iOjEsImFlYWQiOiJBRVMtMjU2LUdDTSIsImtpbmQiOiJjcmVkZW50aWFsLXJldmlzaW9uIiwidmF1bHRJZCI6IjExMTExMTExLTExMTEtNDExMS04MTExLTExMTExMTExMTExMSIsIm1hc3RlcktleUlkIjoiMjIyMjIyMjItMjIyMi00MjIyLTgyMjItMjIyMjIyMjIyMjIyIiwicmV2aXNpb25JZCI6IjMzMzMzMzMzLTMzMzMtNDMzMy04MzMzLTMzMzMzMzMzMzMzMyIsInBhcmVudHMiOltdfQ==",
+    "nonce": "EhISEhISEhISEhIS",
+    "ciphertext": "2Ih9Y1lDgK4X2xNWK3BNhj/vzt7ZQMAUtTWirrrB3RcIwi90dmYLD94g/xhOUXDOa2HzAYXrTOh1xRz2v65M5mt5RsH8BnhGSzyAqPICgHGIm1lkFszE6z7iGq7/CWT+cU1vjrWZKOMEzZtiPKhd4SHYn9u5ZSkPNuX5JX+dww==",
+    "tag": "JRLrqdybV7lRTkd5+vLGLQ=="
+  }
+}

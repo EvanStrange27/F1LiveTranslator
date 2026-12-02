@@ -1,0 +1,557 @@
+{
+  "packages": [
+    {
+      "namespace": "records",
+      "file": "00000000-0000-4000-8000-000000000001.json",
+      "body": {
+        "format": "videolivetrans-archive",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000001",
+        "events": [
+          {
+            "version": 1,
+            "id": "event-001",
+            "type": "rename",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:01.000Z",
+            "data": {
+              "title": "2026 测试大奖赛 · 正赛"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-002",
+            "type": "media",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:02.000Z",
+            "data": {
+              "title": "Synthetic Grand Prix",
+              "url": "https://f1tv.formula1.com/detail/1000000001/synthetic?action=play",
+              "kind": "vod"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-003",
+            "type": "recording",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:03.000Z",
+            "data": {
+              "id": "watch-one",
+              "startedAt": "2026-11-01T00:00:00.000Z"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-004",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:04.000Z",
+            "data": {
+              "id": "legacy-cue",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Box, box.",
+              "startMs": 1000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-005",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:05.000Z",
+            "data": {
+              "cueId": "legacy-cue",
+              "endMs": 3000,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-006",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:06.000Z",
+            "data": {
+              "cueId": "legacy-cue",
+              "text": "进站，进站。",
+              "model": "fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-007",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:07.000Z",
+            "data": {
+              "cueId": "legacy-cue",
+              "text": "",
+              "model": "fixture",
+              "status": "failed"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-008",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:08.000Z",
+            "data": {
+              "id": "natural-cue",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Leclerc is closing",
+              "startMs": 5200,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-009",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:09.000Z",
+            "data": {
+              "cueId": "natural-cue",
+              "endMs": 7100,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-010",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:10.000Z",
+            "data": {
+              "cueId": "natural-cue",
+              "text": "勒克莱尔正在逼近。",
+              "model": "fixture",
+              "status": "complete",
+              "natural": true,
+              "naturalBlocks": [
+                {
+                  "id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                  "unitId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                  "index": 0,
+                  "text": "勒克莱尔",
+                  "startMs": 5000,
+                  "endMs": 6000,
+                  "sourceCueIds": [
+                    "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38"
+                  ],
+                  "runs": [
+                    {
+                      "text": "勒克莱尔",
+                      "driver": {
+                        "id": "charles-leclerc",
+                        "number": 16,
+                        "color": "#E8002D",
+                        "nameZh": "勒克莱尔",
+                        "teamName": "法拉利"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+                  "unitId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                  "index": 1,
+                  "text": "正在逼近。",
+                  "startMs": 6000,
+                  "endMs": 7000,
+                  "sourceCueIds": [
+                    "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38",
+                    "f31765e0b461d831a72a018685641081f2734a8afadf9dd8a3e00b0d211ce882"
+                  ],
+                  "runs": [
+                    {
+                      "text": "正在逼近。"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-011",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:11.000Z",
+            "data": {
+              "id": "source-only-cue",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Track clear.",
+              "startMs": 11000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-012",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:12.000Z",
+            "data": {
+              "cueId": "source-only-cue",
+              "endMs": 13000,
+              "revision": 2,
+              "reason": "pause"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-013",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:13.000Z",
+            "data": {
+              "cueId": "source-only-cue",
+              "endMs": 12000,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-014",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:14.000Z",
+            "data": {
+              "cueId": "source-only-cue",
+              "text": "",
+              "model": "fixture",
+              "status": "complete",
+              "natural": true,
+              "naturalBlocks": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-015",
+            "type": "progress",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:15.000Z",
+            "data": {
+              "positionMs": 14000,
+              "recordingId": "watch-one",
+              "timebase": "f1tv-content-ms",
+              "parents": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-016",
+            "type": "progress",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:16.000Z",
+            "data": {
+              "positionMs": 11000,
+              "recordingId": "watch-one",
+              "timebase": "f1tv-content-ms",
+              "parents": [
+                "event-015"
+              ]
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-017",
+            "type": "progress",
+            "mediaId": "1000000001",
+            "deviceId": "device-two",
+            "createdAt": "2026-11-01T00:00:17.000Z",
+            "data": {
+              "positionMs": 6000,
+              "recordingId": "watch-one",
+              "timebase": "f1tv-content-ms",
+              "parents": [
+                "event-015"
+              ]
+            }
+          }
+        ],
+        "sha256": "2b6121d14055cb42799d45c87ab5d80f6c59f287f186d42b1f6ffd044f089aaa"
+      }
+    },
+    {
+      "namespace": "subtitles",
+      "file": "00000000-0000-4000-8000-000000000002.json",
+      "body": {
+        "format": "f1livetranslator-subtitles",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000002",
+        "records": [
+          {
+            "kind": "source",
+            "mediaId": "1000000001",
+            "trackId": "en-live",
+            "startMs": 5000,
+            "endMs": 7000,
+            "en": "Leclerc is closing",
+            "verified": false,
+            "id": "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38"
+          },
+          {
+            "kind": "source",
+            "mediaId": "1000000001",
+            "trackId": "en-live",
+            "startMs": 7000,
+            "endMs": 9000,
+            "en": "on the leader.",
+            "verified": true,
+            "id": "f31765e0b461d831a72a018685641081f2734a8afadf9dd8a3e00b0d211ce882"
+          },
+          {
+            "kind": "translation",
+            "key": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "result": {
+              "text": "未来的缓存内容，不属于观看记录。",
+              "model": "fixture"
+            }
+          }
+        ],
+        "sha256": "85f61b022280325ad1f03a60279a35e8fa7da652d75506cafc028be6f54023cd"
+      }
+    },
+    {
+      "namespace": "annotations",
+      "file": "00000000-0000-4000-8000-000000000003.json",
+      "body": {
+        "format": "f1livetranslator-annotations",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000003",
+        "events": [
+          {
+            "version": 1,
+            "id": "delete-first",
+            "kind": "deleteFlag",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T01:00:00.000Z",
+            "data": {
+              "flagId": "deleted-flag"
+            }
+          },
+          {
+            "version": 1,
+            "id": "kept-flag",
+            "kind": "flag",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T01:00:00.000Z",
+            "data": {
+              "positionMs": 5900,
+              "timebase": "f1tv-content-ms",
+              "recordingId": "watch-one",
+              "en": "Leclerc is closing",
+              "zh": "勒克莱尔",
+              "enCueId": "natural-cue",
+              "zhCueId": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            }
+          },
+          {
+            "version": 1,
+            "id": "deleted-flag",
+            "kind": "flag",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T01:00:00.000Z",
+            "data": {
+              "positionMs": 4000,
+              "timebase": "f1tv-content-ms",
+              "recordingId": "watch-one",
+              "en": "Leclerc is closing",
+              "zh": "勒克莱尔",
+              "enCueId": "natural-cue",
+              "zhCueId": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            }
+          },
+          {
+            "version": 1,
+            "id": "profile",
+            "kind": "profile",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T01:00:00.000Z",
+            "data": {
+              "season": 2026,
+              "eventId": "test"
+            }
+          }
+        ],
+        "sha256": "9bcb96816a174d71aec7e34ac7ed1f248d22e8f933c322abe320caaf525c9a24"
+      }
+    },
+    {
+      "namespace": "subtitles",
+      "file": "00000000-0000-4000-8000-000000000004.json",
+      "body": {
+        "format": "f1livetranslator-subtitles",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000004",
+        "records": [
+          {
+            "kind": "source",
+            "mediaId": "1000000001",
+            "trackId": "en-live",
+            "startMs": 5000,
+            "endMs": 7000,
+            "en": "Leclerc is closing",
+            "verified": true,
+            "id": "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38"
+          }
+        ],
+        "sha256": "c0146dc10550d717d0bc263dfa893392df65de33e95da1efc5e60c4289a258ef"
+      }
+    }
+  ],
+  "expected": {
+    "media": [
+      {
+        "id": "1000000001",
+        "title": "2026 测试大奖赛 · 正赛",
+        "updatedAt": "2026-11-01T00:00:11.000Z",
+        "total": 3,
+        "translated": 3,
+        "visits": 1,
+        "progress": [
+          {
+            "id": "event-016",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:16.000Z",
+            "positionMs": 11000
+          },
+          {
+            "id": "event-017",
+            "deviceId": "device-two",
+            "createdAt": "2026-11-01T00:00:17.000Z",
+            "positionMs": 6000
+          }
+        ],
+        "flags": [
+          {
+            "id": "kept-flag",
+            "positionMs": 5900,
+            "en": "Leclerc is closing",
+            "zh": "勒克莱尔",
+            "enCueId": "natural-cue",
+            "zhCueId": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          }
+        ],
+        "rows": [
+          {
+            "id": "legacy-cue",
+            "en": "Box, box.",
+            "zh": "进站，进站。",
+            "startMs": 1000,
+            "endMs": 3000,
+            "status": "complete",
+            "natural": false,
+            "runs": [],
+            "sources": [],
+            "timingSource": "observed"
+          },
+          {
+            "id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "en": "Leclerc is closing",
+            "zh": "勒克莱尔",
+            "startMs": 5000,
+            "endMs": 6000,
+            "status": "complete",
+            "natural": true,
+            "runs": [
+              {
+                "text": "勒克莱尔",
+                "driver": {
+                  "id": "charles-leclerc",
+                  "number": 16,
+                  "color": "#E8002D",
+                  "nameZh": "勒克莱尔",
+                  "teamName": "法拉利"
+                }
+              }
+            ],
+            "sources": [
+              {
+                "id": "natural-cue",
+                "sourceCueId": "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38",
+                "en": "Leclerc is closing",
+                "startMs": 5000,
+                "endMs": 7000
+              }
+            ],
+            "timingSource": "semantic"
+          },
+          {
+            "id": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "en": "Leclerc is closing",
+            "zh": "正在逼近。",
+            "startMs": 6000,
+            "endMs": 7000,
+            "status": "complete",
+            "natural": true,
+            "runs": [
+              {
+                "text": "正在逼近。"
+              }
+            ],
+            "sources": [
+              {
+                "id": "natural-cue",
+                "sourceCueId": "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38",
+                "en": "Leclerc is closing",
+                "startMs": 5000,
+                "endMs": 7000
+              }
+            ],
+            "timingSource": "semantic"
+          },
+          {
+            "id": "source-only-cue",
+            "en": "Track clear.",
+            "zh": "",
+            "startMs": 11000,
+            "endMs": 13000,
+            "status": "source-only",
+            "natural": true,
+            "runs": [],
+            "sources": [],
+            "timingSource": "observed"
+          }
+        ]
+      }
+    ]
+  }
+}

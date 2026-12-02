@@ -1,0 +1,3212 @@
+{
+  "packages": [
+    {
+      "namespace": "records",
+      "file": "00000000-0000-4000-8000-000000000001.json",
+      "body": {
+        "format": "videolivetrans-archive",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000001",
+        "events": [
+          {
+            "version": 1,
+            "id": "event-001",
+            "type": "rename",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:01.000Z",
+            "data": {
+              "title": "2026 测试大奖赛 · 正赛"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-002",
+            "type": "media",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:02.000Z",
+            "data": {
+              "title": "Synthetic Grand Prix",
+              "url": "https://f1tv.formula1.com/detail/1000000001/synthetic?action=play",
+              "kind": "vod"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-003",
+            "type": "recording",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:03.000Z",
+            "data": {
+              "id": "watch-one",
+              "startedAt": "2026-11-01T00:00:00.000Z"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-004",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:04.000Z",
+            "data": {
+              "id": "legacy-cue",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Box, box.",
+              "startMs": 1000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-005",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:05.000Z",
+            "data": {
+              "cueId": "legacy-cue",
+              "endMs": 3000,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-006",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:06.000Z",
+            "data": {
+              "cueId": "legacy-cue",
+              "text": "进站，进站。",
+              "model": "fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-007",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:07.000Z",
+            "data": {
+              "cueId": "legacy-cue",
+              "text": "",
+              "model": "fixture",
+              "status": "failed"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-008",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:08.000Z",
+            "data": {
+              "id": "natural-cue",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Leclerc is closing",
+              "startMs": 5200,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-009",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:09.000Z",
+            "data": {
+              "cueId": "natural-cue",
+              "endMs": 7100,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-010",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:10.000Z",
+            "data": {
+              "cueId": "natural-cue",
+              "text": "勒克莱尔正在逼近。",
+              "model": "fixture",
+              "status": "complete",
+              "natural": true,
+              "naturalBlocks": [
+                {
+                  "id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                  "unitId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                  "index": 0,
+                  "text": "勒克莱尔",
+                  "startMs": 5000,
+                  "endMs": 6000,
+                  "sourceCueIds": [
+                    "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38"
+                  ],
+                  "runs": [
+                    {
+                      "text": "勒克莱尔",
+                      "driver": {
+                        "id": "charles-leclerc",
+                        "number": 16,
+                        "color": "#E8002D",
+                        "nameZh": "勒克莱尔",
+                        "teamName": "法拉利"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+                  "unitId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                  "index": 1,
+                  "text": "正在逼近。",
+                  "startMs": 6000,
+                  "endMs": 7000,
+                  "sourceCueIds": [
+                    "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38",
+                    "f31765e0b461d831a72a018685641081f2734a8afadf9dd8a3e00b0d211ce882"
+                  ],
+                  "runs": [
+                    {
+                      "text": "正在逼近。"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-011",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:11.000Z",
+            "data": {
+              "id": "source-only-cue",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Track clear.",
+              "startMs": 11000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-012",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:12.000Z",
+            "data": {
+              "cueId": "source-only-cue",
+              "endMs": 13000,
+              "revision": 2,
+              "reason": "pause"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-013",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:13.000Z",
+            "data": {
+              "cueId": "source-only-cue",
+              "endMs": 12000,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-014",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:14.000Z",
+            "data": {
+              "cueId": "source-only-cue",
+              "text": "",
+              "model": "fixture",
+              "status": "complete",
+              "natural": true,
+              "naturalBlocks": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-015",
+            "type": "progress",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:15.000Z",
+            "data": {
+              "positionMs": 14000,
+              "recordingId": "watch-one",
+              "timebase": "f1tv-content-ms",
+              "parents": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-016",
+            "type": "progress",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T00:00:16.000Z",
+            "data": {
+              "positionMs": 11000,
+              "recordingId": "watch-one",
+              "timebase": "f1tv-content-ms",
+              "parents": [
+                "event-015"
+              ]
+            }
+          },
+          {
+            "version": 1,
+            "id": "event-017",
+            "type": "progress",
+            "mediaId": "1000000001",
+            "deviceId": "device-two",
+            "createdAt": "2026-11-01T00:00:17.000Z",
+            "data": {
+              "positionMs": 6000,
+              "recordingId": "watch-one",
+              "timebase": "f1tv-content-ms",
+              "parents": [
+                "event-015"
+              ]
+            }
+          }
+        ],
+        "sha256": "2b6121d14055cb42799d45c87ab5d80f6c59f287f186d42b1f6ffd044f089aaa"
+      }
+    },
+    {
+      "namespace": "subtitles",
+      "file": "00000000-0000-4000-8000-000000000002.json",
+      "body": {
+        "format": "f1livetranslator-subtitles",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000002",
+        "records": [
+          {
+            "kind": "source",
+            "mediaId": "1000000001",
+            "trackId": "en-live",
+            "startMs": 5000,
+            "endMs": 7000,
+            "en": "Leclerc is closing",
+            "verified": false,
+            "id": "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38"
+          },
+          {
+            "kind": "source",
+            "mediaId": "1000000001",
+            "trackId": "en-live",
+            "startMs": 7000,
+            "endMs": 9000,
+            "en": "on the leader.",
+            "verified": true,
+            "id": "f31765e0b461d831a72a018685641081f2734a8afadf9dd8a3e00b0d211ce882"
+          },
+          {
+            "kind": "translation",
+            "key": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "result": {
+              "text": "未来的缓存内容，不属于观看记录。",
+              "model": "fixture"
+            }
+          }
+        ],
+        "sha256": "85f61b022280325ad1f03a60279a35e8fa7da652d75506cafc028be6f54023cd"
+      }
+    },
+    {
+      "namespace": "annotations",
+      "file": "00000000-0000-4000-8000-000000000003.json",
+      "body": {
+        "format": "f1livetranslator-annotations",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000003",
+        "events": [
+          {
+            "version": 1,
+            "id": "delete-first",
+            "kind": "deleteFlag",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T01:00:00.000Z",
+            "data": {
+              "flagId": "deleted-flag"
+            }
+          },
+          {
+            "version": 1,
+            "id": "kept-flag",
+            "kind": "flag",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T01:00:00.000Z",
+            "data": {
+              "positionMs": 5900,
+              "timebase": "f1tv-content-ms",
+              "recordingId": "watch-one",
+              "en": "Leclerc is closing",
+              "zh": "勒克莱尔",
+              "enCueId": "natural-cue",
+              "zhCueId": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            }
+          },
+          {
+            "version": 1,
+            "id": "deleted-flag",
+            "kind": "flag",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T01:00:00.000Z",
+            "data": {
+              "positionMs": 4000,
+              "timebase": "f1tv-content-ms",
+              "recordingId": "watch-one",
+              "en": "Leclerc is closing",
+              "zh": "勒克莱尔",
+              "enCueId": "natural-cue",
+              "zhCueId": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            }
+          },
+          {
+            "version": 1,
+            "id": "profile",
+            "kind": "profile",
+            "mediaId": "1000000001",
+            "deviceId": "device-one",
+            "createdAt": "2026-11-01T01:00:00.000Z",
+            "data": {
+              "season": 2026,
+              "eventId": "test"
+            }
+          }
+        ],
+        "sha256": "9bcb96816a174d71aec7e34ac7ed1f248d22e8f933c322abe320caaf525c9a24"
+      }
+    },
+    {
+      "namespace": "subtitles",
+      "file": "00000000-0000-4000-8000-000000000004.json",
+      "body": {
+        "format": "f1livetranslator-subtitles",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000004",
+        "records": [
+          {
+            "kind": "source",
+            "mediaId": "1000000001",
+            "trackId": "en-live",
+            "startMs": 5000,
+            "endMs": 7000,
+            "en": "Leclerc is closing",
+            "verified": true,
+            "id": "fa6d5ab7f11d7962880bb68cf5f841a0f4bfad5e1036c58d12362b0f2754aa38"
+          }
+        ],
+        "sha256": "c0146dc10550d717d0bc263dfa893392df65de33e95da1efc5e60c4289a258ef"
+      }
+    },
+    {
+      "namespace": "records",
+      "file": "00000000-0000-4000-8000-000000000005.json",
+      "body": {
+        "format": "videolivetrans-archive",
+        "version": 1,
+        "id": "00000000-0000-4000-8000-000000000005",
+        "events": [
+          {
+            "version": 1,
+            "id": "ui-cue-0",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-0",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 1. The gap is closing as the cars approach the next corner.",
+              "startMs": 15000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-0",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-0",
+              "endMs": 19500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-0",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-0",
+              "text": "第 1 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-1",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-1",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 2. The gap is closing as the cars approach the next corner.",
+              "startMs": 20000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-1",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-1",
+              "endMs": 24500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-1",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-1",
+              "text": "第 2 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-2",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-2",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 3. The gap is closing as the cars approach the next corner.",
+              "startMs": 25000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-2",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-2",
+              "endMs": 29500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-2",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-2",
+              "text": "第 3 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-3",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-3",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 4. The gap is closing as the cars approach the next corner.",
+              "startMs": 30000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-3",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-3",
+              "endMs": 34500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-3",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-3",
+              "text": "第 4 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-4",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-4",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 5. The gap is closing as the cars approach the next corner.",
+              "startMs": 35000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-4",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-4",
+              "endMs": 39500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-4",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-4",
+              "text": "第 5 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-5",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-5",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 6. The gap is closing as the cars approach the next corner.",
+              "startMs": 40000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-5",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-5",
+              "endMs": 44500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-5",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-5",
+              "text": "第 6 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-6",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-6",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 7. The gap is closing as the cars approach the next corner.",
+              "startMs": 45000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-6",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-6",
+              "endMs": 49500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-6",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-6",
+              "text": "第 7 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-7",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-7",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 8. The gap is closing as the cars approach the next corner.",
+              "startMs": 50000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-7",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-7",
+              "endMs": 54500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-7",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-7",
+              "text": "第 8 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-8",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-8",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 9. The gap is closing as the cars approach the next corner.",
+              "startMs": 55000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-8",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-8",
+              "endMs": 59500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-8",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-8",
+              "text": "第 9 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-9",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-9",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 10. The gap is closing as the cars approach the next corner.",
+              "startMs": 60000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-9",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-9",
+              "endMs": 64500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-9",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-9",
+              "text": "第 10 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-10",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-10",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 11. The gap is closing as the cars approach the next corner.",
+              "startMs": 65000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-10",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-10",
+              "endMs": 69500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-10",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-10",
+              "text": "第 11 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-11",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-11",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 12. The gap is closing as the cars approach the next corner.",
+              "startMs": 70000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-11",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-11",
+              "endMs": 74500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-11",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-11",
+              "text": "第 12 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-12",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-12",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 13. The gap is closing as the cars approach the next corner.",
+              "startMs": 75000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-12",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-12",
+              "endMs": 79500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-12",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-12",
+              "text": "第 13 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-13",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-13",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 14. The gap is closing as the cars approach the next corner.",
+              "startMs": 80000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-13",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-13",
+              "endMs": 84500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-13",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-13",
+              "text": "第 14 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-14",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-14",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 15. The gap is closing as the cars approach the next corner.",
+              "startMs": 85000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-14",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-14",
+              "endMs": 89500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-14",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-14",
+              "text": "第 15 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-15",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-15",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 16. The gap is closing as the cars approach the next corner.",
+              "startMs": 90000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-15",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-15",
+              "endMs": 94500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-15",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-15",
+              "text": "第 16 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-16",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-16",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 17. The gap is closing as the cars approach the next corner.",
+              "startMs": 95000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-16",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-16",
+              "endMs": 99500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-16",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-16",
+              "text": "第 17 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-17",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-17",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 18. The gap is closing as the cars approach the next corner.",
+              "startMs": 100000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-17",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-17",
+              "endMs": 104500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-17",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-17",
+              "text": "第 18 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-18",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-18",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 19. The gap is closing as the cars approach the next corner.",
+              "startMs": 105000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-18",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-18",
+              "endMs": 109500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-18",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-18",
+              "text": "第 19 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-19",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-19",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 20. The gap is closing as the cars approach the next corner.",
+              "startMs": 110000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-19",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-19",
+              "endMs": 114500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-19",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-19",
+              "text": "第 20 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-20",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-20",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 21. The gap is closing as the cars approach the next corner.",
+              "startMs": 115000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-20",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-20",
+              "endMs": 119500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-20",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-20",
+              "text": "第 21 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-21",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-21",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 22. The gap is closing as the cars approach the next corner.",
+              "startMs": 120000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-21",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-21",
+              "endMs": 124500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-21",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-21",
+              "text": "第 22 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-22",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-22",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 23. The gap is closing as the cars approach the next corner.",
+              "startMs": 125000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-22",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-22",
+              "endMs": 129500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-22",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-22",
+              "text": "第 23 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-23",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-23",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 24. The gap is closing as the cars approach the next corner.",
+              "startMs": 130000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-23",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-23",
+              "endMs": 134500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-23",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-23",
+              "text": "第 24 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-24",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-24",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 25. The gap is closing as the cars approach the next corner.",
+              "startMs": 135000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-24",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-24",
+              "endMs": 139500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-24",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-24",
+              "text": "第 25 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-25",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-25",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 26. The gap is closing as the cars approach the next corner.",
+              "startMs": 140000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-25",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-25",
+              "endMs": 144500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-25",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-25",
+              "text": "第 26 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-26",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-26",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 27. The gap is closing as the cars approach the next corner.",
+              "startMs": 145000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-26",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-26",
+              "endMs": 149500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-26",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-26",
+              "text": "第 27 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-27",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-27",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 28. The gap is closing as the cars approach the next corner.",
+              "startMs": 150000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-27",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-27",
+              "endMs": 154500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-27",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-27",
+              "text": "第 28 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-28",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-28",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 29. The gap is closing as the cars approach the next corner.",
+              "startMs": 155000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-28",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-28",
+              "endMs": 159500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-28",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-28",
+              "text": "第 29 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-29",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-29",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 30. The gap is closing as the cars approach the next corner.",
+              "startMs": 160000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-29",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-29",
+              "endMs": 164500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-29",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-29",
+              "text": "第 30 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-30",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-30",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 31. The gap is closing as the cars approach the next corner.",
+              "startMs": 165000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-30",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-30",
+              "endMs": 169500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-30",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-30",
+              "text": "第 31 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-31",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-31",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 32. The gap is closing as the cars approach the next corner.",
+              "startMs": 170000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-31",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-31",
+              "endMs": 174500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-31",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-31",
+              "text": "第 32 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-32",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-32",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 33. The gap is closing as the cars approach the next corner.",
+              "startMs": 175000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-32",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-32",
+              "endMs": 179500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-32",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-32",
+              "text": "第 33 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-33",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-33",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 34. The gap is closing as the cars approach the next corner.",
+              "startMs": 180000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-33",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-33",
+              "endMs": 184500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-33",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-33",
+              "text": "第 34 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-34",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-34",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 35. The gap is closing as the cars approach the next corner.",
+              "startMs": 185000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-34",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-34",
+              "endMs": 189500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-34",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-34",
+              "text": "第 35 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-35",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-35",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 36. The gap is closing as the cars approach the next corner.",
+              "startMs": 190000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-35",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-35",
+              "endMs": 194500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-35",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-35",
+              "text": "第 36 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-36",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-36",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 37. The gap is closing as the cars approach the next corner.",
+              "startMs": 195000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-36",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-36",
+              "endMs": 199500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-36",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-36",
+              "text": "第 37 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-37",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-37",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 38. The gap is closing as the cars approach the next corner.",
+              "startMs": 200000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-37",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-37",
+              "endMs": 204500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-37",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-37",
+              "text": "第 38 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-38",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-38",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 39. The gap is closing as the cars approach the next corner.",
+              "startMs": 205000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-38",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-38",
+              "endMs": 209500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-38",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-38",
+              "text": "第 39 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-39",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-39",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 40. The gap is closing as the cars approach the next corner.",
+              "startMs": 210000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-39",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-39",
+              "endMs": 214500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-39",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-39",
+              "text": "第 40 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-40",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-40",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 41. The gap is closing as the cars approach the next corner.",
+              "startMs": 215000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-40",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-40",
+              "endMs": 219500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-40",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-40",
+              "text": "第 41 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-41",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-41",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 42. The gap is closing as the cars approach the next corner.",
+              "startMs": 220000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-41",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-41",
+              "endMs": 224500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-41",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-41",
+              "text": "第 42 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-42",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-42",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 43. The gap is closing as the cars approach the next corner.",
+              "startMs": 225000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-42",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-42",
+              "endMs": 229500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-42",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-42",
+              "text": "第 43 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-43",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-43",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 44. The gap is closing as the cars approach the next corner.",
+              "startMs": 230000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-43",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-43",
+              "endMs": 234500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-43",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-43",
+              "text": "第 44 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-44",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-44",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 45. The gap is closing as the cars approach the next corner.",
+              "startMs": 235000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-44",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-44",
+              "endMs": 239500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-44",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-44",
+              "text": "第 45 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-45",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-45",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 46. The gap is closing as the cars approach the next corner.",
+              "startMs": 240000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-45",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-45",
+              "endMs": 244500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-45",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-45",
+              "text": "第 46 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-46",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-46",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 47. The gap is closing as the cars approach the next corner.",
+              "startMs": 245000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-46",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-46",
+              "endMs": 249500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-46",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-46",
+              "text": "第 47 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-47",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-47",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 48. The gap is closing as the cars approach the next corner.",
+              "startMs": 250000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-47",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-47",
+              "endMs": 254500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-47",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-47",
+              "text": "第 48 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-48",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-48",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 49. The gap is closing as the cars approach the next corner.",
+              "startMs": 255000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-48",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-48",
+              "endMs": 259500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-48",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-48",
+              "text": "第 49 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-49",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-49",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 50. The gap is closing as the cars approach the next corner.",
+              "startMs": 260000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-49",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-49",
+              "endMs": 264500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-49",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-49",
+              "text": "第 50 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-50",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-50",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 51. The gap is closing as the cars approach the next corner.",
+              "startMs": 265000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-50",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-50",
+              "endMs": 269500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-50",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-50",
+              "text": "第 51 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-51",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-51",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 52. The gap is closing as the cars approach the next corner.",
+              "startMs": 270000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-51",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-51",
+              "endMs": 274500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-51",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-51",
+              "text": "第 52 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-52",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-52",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 53. The gap is closing as the cars approach the next corner.",
+              "startMs": 275000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-52",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-52",
+              "endMs": 279500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-52",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-52",
+              "text": "第 53 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-53",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-53",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 54. The gap is closing as the cars approach the next corner.",
+              "startMs": 280000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-53",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-53",
+              "endMs": 284500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-53",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-53",
+              "text": "第 54 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-54",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-54",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 55. The gap is closing as the cars approach the next corner.",
+              "startMs": 285000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-54",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-54",
+              "endMs": 289500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-54",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-54",
+              "text": "第 55 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-55",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-55",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 56. The gap is closing as the cars approach the next corner.",
+              "startMs": 290000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-55",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-55",
+              "endMs": 294500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-55",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-55",
+              "text": "第 56 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-56",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-56",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 57. The gap is closing as the cars approach the next corner.",
+              "startMs": 295000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-56",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-56",
+              "endMs": 299500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-56",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-56",
+              "text": "第 57 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-57",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-57",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 58. The gap is closing as the cars approach the next corner.",
+              "startMs": 300000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-57",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-57",
+              "endMs": 304500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-57",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-57",
+              "text": "第 58 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-58",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-58",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 59. The gap is closing as the cars approach the next corner.",
+              "startMs": 305000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-58",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-58",
+              "endMs": 309500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-58",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-58",
+              "text": "第 59 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cue-59",
+            "type": "cue",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "id": "ui-cue-59",
+              "recordingId": "watch-one",
+              "trackId": "en-live",
+              "en": "Lap 60. The gap is closing as the cars approach the next corner.",
+              "startMs": 310000,
+              "timebase": "f1tv-content-ms",
+              "epoch": 0,
+              "previous": []
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-cueEnd-59",
+            "type": "cueEnd",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-59",
+              "endMs": 314500,
+              "revision": 1,
+              "reason": "replace"
+            }
+          },
+          {
+            "version": 1,
+            "id": "ui-translation-59",
+            "type": "translation",
+            "mediaId": "1000000001",
+            "deviceId": "fixture-device",
+            "createdAt": "2026-11-01T02:00:00.000Z",
+            "data": {
+              "cueId": "ui-cue-59",
+              "text": "第 60 圈。赛车接近下一个弯道，前后车之间的距离正在缩小。",
+              "model": "synthetic-ui-fixture",
+              "status": "complete"
+            }
+          }
+        ],
+        "sha256": "aafe65d75473d44fd3f0d571a417286f0980a30d12410ad2afb8060eb8fb1cbd"
+      }
+    }
+  ]
+}
